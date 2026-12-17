@@ -12,7 +12,7 @@ Each webhook type can have different URLs.
 
 ## New status
 
-For more information about statuses [read here](Working%20with%20cases/#post-apiv3casestatus)
+For more information about statuses [read here](Working%20with%20cases.md/#post-apiv3casestatus)
 
 This webhook triggers every time a status was added to the casee. One case can have more than one status with the same key, and this webhook will be triggered every time unless the previous status and the current one are the same.
 
@@ -69,7 +69,7 @@ Also note that both "New status" and "Status transition" can be fired simultaneo
 
 ## New cost proposal
 
-For more information about cost proposals [read here](Cost%20proposal%20API/)
+For more information about cost proposals [read here](Cost%20proposals.md/)
 
 Example:
 ```
@@ -103,7 +103,7 @@ Example:
 
 ## New message
 
-For more information about messages [read here](Messages/)
+For more information about messages [read here](Messages.md/)
 
 This webhook can't be send to the party who actually sent the message, only to the party receieving it.
 
@@ -153,7 +153,7 @@ Example:
 
 ## New file uploaded
 
-For more information about file upload [read here](Working%20with%20cases/#post-apiv3casefiles)
+For more information about file upload [read here](Working%20with%20cases.md/#post-apiv3casefiles)
 
 Example:
 ```
@@ -168,10 +168,10 @@ Example:
   ]
 }
 ```
-For more information about file types [read here](Data%20types%20and%20structures/#FileType)
+For more information about file types [read here](Data%20types%20and%20structures.md/#FileType)
 ## Case updated
 
-The webhook's body is similar to the input of [POST /api/v2/case/update](Working%20with%20cases/#post-apiv2caseupdate)
+The webhook's body is similar to the input of [POST /api/v2/case/update](Working%20with%20cases.md/#post-apiv2caseupdate)
 
 If any key was removed, we send it with `null` value.
 
@@ -214,7 +214,7 @@ Example:
 
 This webhook is being sent only to partners, since it contains the entity originated at service provider's side. 
 
-For more information about invoices [read here](Invoices).
+For more information about invoices [read here](Invoices.md).
 
 Webhook is connected to Invoice statuses in ServiceOrderHub's service provider settings. A status triggering invoice webhooks must have the "Send to client" flag checked. Status is being sent by the provider upon creating an invoice.
 
